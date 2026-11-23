@@ -1,0 +1,47 @@
+{
+    "experiment": "HTR Pilot CRNN vs TrOCR",
+    "dataset_csv": "data\\annotations\\manual_lines_pilot.csv",
+    "total_original_samples": 281,
+    "verified_samples": 243,
+    "excluded_samples": 38,
+    "split_method": "source_page_grouped",
+    "page_split": {
+        "train": [
+            "catatan_2.jpg",
+            "catatan_4.jpg",
+            "catatan_5.jpg",
+            "catatan_7.jpg",
+            "catatan_10.jpg",
+            "catatan_11.jpg",
+            "catatan_12.jpg"
+        ],
+        "validation": [
+            "catatan_3.jpg",
+            "catatan_9.jpg"
+        ],
+        "test": [
+            "catatan_1.jpg",
+            "catatan_6.jpg"
+        ]
+    },
+    "sample_counts": {
+        "train": 155,
+        "validation": 44,
+        "test": 44
+    },
+    "page_summary": {
+        "test:catatan_1.jpg": 20,
+        "test:catatan_6.jpg": 24,
+        "train:catatan_10.jpg": 20,
+        "train:catatan_11.jpg": 27,
+        "train:catatan_12.jpg": 27,
+        "train:catatan_2.jpg": 17,
+        "train:catatan_4.jpg": 19,
+        "train:catatan_5.jpg": 18,
+        "train:catatan_7.jpg": 27,
+        "validation:catatan_3.jpg": 23,
+        "validation:catatan_9.jpg": 21
+    },
+    "random_seed": null,
+    "note": "Fixed page-based pilot split. No random sample-level splitting."
+}

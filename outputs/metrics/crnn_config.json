@@ -1,0 +1,19 @@
+{
+    "seed": 42,
+    "epochs": 100,
+    "batch_size": 4,
+    "gradient_accumulation": 2,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "scheduler": "ReduceLROnPlateau",
+    "loss": "CTCLoss",
+    "blank_index": 0,
+    "mixed_precision": true,
+    "image_height": 64,
+    "hidden_size": 256,
+    "lstm_layers": 2,
+    "dropout": 0.2,
+    "device": "NVIDIA GeForce RTX 3050",
+    "test_used_during_training": false
+}
