@@ -1,0 +1,11 @@
+# Install the CUDA build of torch first on NVIDIA machines.
+torch>=2.6,<3
+transformers==4.56.2
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+pillow>=10
+safetensors
+tqdm
+ipykernel
+ipywidgets

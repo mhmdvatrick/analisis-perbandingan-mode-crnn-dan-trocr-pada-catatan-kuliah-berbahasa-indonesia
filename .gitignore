@@ -1,1 +1,10 @@
 .venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+outputs/
+data/dataset_v1_review/backups/
+*.pt
+*.pth
+*.safetensors
+.env
