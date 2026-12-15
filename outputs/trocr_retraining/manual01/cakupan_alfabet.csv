@@ -1,0 +1,4 @@
+split,jenis,kemunculan,rincian
+train,0,0,{}
+validation,4,10,"{'%': 3, '↝': 5, '″': 1, '+': 1}"
+test,0,0,{}

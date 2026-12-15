@@ -1,0 +1,5 @@
+line_id,image_path,split,review
+catatan_3_line_007,data/processed/manual_lines/catatan_3_line_007.png,train,Potongan tulisan lain di tepi atas. Periksa batas baris.
+catatan_6_line_001,data/processed/manual_lines/catatan_6_line_001.png,validation,Periksa kapitalisasi awal terhadap foto.
+v1_catatan_17_line_015,data/processed/reviewed_lines/catatan_17_line_015__18_391_499_417.png,train,Periksa tanda gabung Unicode sesudah angka superskrip pada label.
+v1_catatan_42_line_020,data/processed/reviewed_lines/catatan_42_line_020__31_1519_1289_1579.png,validation,Akhir teks dekat batas kanan. Periksa kata terakhir pada foto.

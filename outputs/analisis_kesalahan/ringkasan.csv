@@ -1,0 +1,3 @@
+﻿model,baris,jumlah_halaman,karakter,kata,substitusi,insersi,delesi,edit_kata,CER_pct,WER_pct
+CRNN,116,5,6459,915,324,55,161,334,8.360427310729214,36.50273224043716
+TrOCR,116,5,6459,915,237,43,105,228,5.960675027093977,24.918032786885245

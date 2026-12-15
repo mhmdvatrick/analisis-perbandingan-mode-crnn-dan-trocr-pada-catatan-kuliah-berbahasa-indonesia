@@ -1,0 +1,5 @@
+line_id,source_page,image_path,transcription,prediction,loss,chars,generated,steps,eos,repeat,dots,short,cer,wer
+v1_catatan_48_line_029,catatan_48.jpeg,data/dataset_v1_review/crops/catatan_48_line_029__370_81_446_107.png,bar.,brew-,2.9108071327209473,4,5,3,True,False,False,False,100.0,100.0
+v1_catatan_18_line_019,catatan_18.jpg,data/dataset_v1_review/crops/catatan_18_line_019__7_703_162_745.png,mata saya.,oppenatasaya.,2.762460947036743,10,13,8,True,False,False,False,60.0,100.0
+catatan_3_line_009,catatan_3.jpg,data/processed/manual_lines/catatan_3_line_009.png,- Ozon,# # #,6.976029872894287,6,5,4,True,False,False,False,83.33333333333333,150.0
+v1_catatan_26_line_019,catatan_26.jpg,data/processed/reviewed_lines/catatan_26_line_019__13_732_733_758.png,6. Pengertian Senam Irama,# . Pengertian Senam-Irama _ 0 0 0-000,2.9770781993865967,25,38,17,True,True,False,False,60.0,175.0

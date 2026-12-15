@@ -1,0 +1,17 @@
+{
+  "epoch": 2,
+  "train_loss": 5.974100947380066,
+  "val_loss": 6.427886962890625,
+  "cer": 155.8653846153846,
+  "wer": 159.50920245398774,
+  "lr": 3e-05,
+  "next_lr": 3e-05,
+  "updates": 8,
+  "skips": 0,
+  "stale": 0,
+  "seconds": 32.41913220001152,
+  "tag": "legacy",
+  "method": "A",
+  "initial_lr": 3e-05,
+  "accum": 8
+}

@@ -1,0 +1,4 @@
+line_id,source_page,image_path,transcription,prediction,loss,chars,generated,steps,eos,repeat,dots,short,cer,wer
+catatan_6_line_001,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_001.png,soal :,small .,8.151512145996094,6,7,3,True,False,False,False,50.0,100.0
+catatan_6_line_002,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_002.png,1. Apakah gempa bumi itu?,the Alabama semen boom itself,13.484206199645996,25,29,7,True,False,False,False,68.0,100.0
+catatan_6_line_003,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_003.png,2. Apa yang menyebabkan terjadi nya Tsunami?,the Allies have more-shadow techniques Taiwan ? .,11.546607971191406,44,49,11,True,False,False,False,81.81818181818181,114.28571428571429

@@ -1,0 +1,7 @@
+Uji pada 116 potongan dari 5 halaman.
+Karakter test di luar alfabet CRNN muncul 0 kali.
+CER · CRNN 7.199 dan TrOCR 55.550. Nilai CRNN lebih rendah 48.351 poin persentase.
+WER · CRNN 33.552 dan TrOCR 100.765. Nilai CRNN lebih rendah 67.213 poin persentase.
+Median latensi · CRNN 35.167 dan TrOCR 268.935. Nilai CRNN lebih rendah 233.767 ms per crop.
+CRNN mengenali 12 baris secara tepat.
+TrOCR mengenali 0 baris secara tepat.

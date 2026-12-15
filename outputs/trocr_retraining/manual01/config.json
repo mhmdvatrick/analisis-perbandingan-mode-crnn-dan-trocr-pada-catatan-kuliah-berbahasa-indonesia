@@ -1,0 +1,41 @@
+{
+  "loss": "aligned_ce",
+  "preprocessing": "A",
+  "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+  "manifest_sha256": "9bdf93880ec5c761dc1f67dcb117075e79f45259bb6423cedccad6aaf094be80",
+  "seed": 42,
+  "base": "microsoft/trocr-base-handwritten",
+  "epochs": {
+    "CRNN": 80,
+    "TrOCR": 15
+  },
+  "patience": {
+    "CRNN": 10,
+    "TrOCR": 5
+  },
+  "lr_patience": {
+    "CRNN": 4,
+    "TrOCR": 2
+  },
+  "batch": {
+    "CRNN": 4,
+    "TrOCR": 1
+  },
+  "accum": {
+    "CRNN": 2,
+    "TrOCR": 4
+  },
+  "lr": {
+    "CRNN": 0.001,
+    "TrOCR": 1e-05
+  },
+  "freeze_encoder": false,
+  "max_tokens": 128,
+  "warmup": 5,
+  "repeats": 3,
+  "torch": "2.12.1+cu132",
+  "transformers": "4.56.2",
+  "device": "NVIDIA GeForce RTX 3050",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "master_sha256": "15cdcfe33c08c528fb2f413251819a870b7fb4adf2e46d16cdb9b961e5f5b4a7"
+}

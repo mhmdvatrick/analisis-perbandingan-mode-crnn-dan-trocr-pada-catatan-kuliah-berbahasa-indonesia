@@ -1,0 +1,5 @@
+line_id,source_page,image_path,transcription,prediction,loss,chars,generated,steps,eos,repeat,dots,short,cer,wer
+v1_catatan_48_line_029,catatan_48.jpeg,data/dataset_v1_review/crops/catatan_48_line_029__370_81_446_107.png,bar.,baroo,4.336360454559326,4,5,3,True,False,False,False,50.0,100.0
+v1_catatan_18_line_019,catatan_18.jpg,data/dataset_v1_review/crops/catatan_18_line_019__7_703_162_745.png,mata saya.,throatasayers,8.578680038452148,10,13,5,True,False,False,False,80.0,100.0
+catatan_3_line_009,catatan_3.jpg,data/processed/manual_lines/catatan_3_line_009.png,- Ozon,spoken,9.998184204101562,6,6,3,True,False,False,False,83.33333333333333,100.0
+v1_catatan_26_line_019,catatan_26.jpg,data/processed/reviewed_lines/catatan_26_line_019__13_732_733_758.png,6. Pengertian Senam Irama,the Pongertian Senann Irama 1887 1889,12.804082870483398,25,37,14,True,False,False,False,64.0,125.0

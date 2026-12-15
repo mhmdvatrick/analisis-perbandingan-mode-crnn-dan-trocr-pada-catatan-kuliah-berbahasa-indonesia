@@ -1,0 +1,4 @@
+line_id,source_page,image_path,transcription,prediction,loss,chars,generated,steps,eos,repeat,dots,short,cer,wer
+catatan_6_line_001,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_001.png,soal :,0,9.6765775680542,6,1,2,True,False,False,True,100.0,100.0
+catatan_6_line_002,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_002.png,1. Apakah gempa bumi itu?,1953 54,10.865877151489258,25,7,4,True,False,False,True,92.0,100.0
+catatan_6_line_003,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_003.png,2. Apa yang menyebabkan terjadi nya Tsunami?,1962 1963 1965 66,10.78862190246582,44,17,6,True,False,False,True,93.18181818181819,100.0

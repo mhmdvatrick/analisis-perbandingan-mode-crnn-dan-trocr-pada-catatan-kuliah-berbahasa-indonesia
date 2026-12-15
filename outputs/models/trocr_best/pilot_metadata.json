@@ -1,0 +1,29 @@
+{
+  "model_name": "microsoft/trocr-base-handwritten",
+  "best_epoch": 9,
+  "best_validation_cer": 0.14469914040114612,
+  "validation_wer_at_best_cer": 0.5351170568561873,
+  "train_samples": 155,
+  "validation_samples": 44,
+  "train_pages": [
+    "catatan_10.jpg",
+    "catatan_11.jpg",
+    "catatan_12.jpg",
+    "catatan_2.jpg",
+    "catatan_4.jpg",
+    "catatan_5.jpg",
+    "catatan_7.jpg"
+  ],
+  "validation_pages": [
+    "catatan_3.jpg",
+    "catatan_9.jpg"
+  ],
+  "learning_rate": 1e-05,
+  "batch_size": 1,
+  "gradient_accumulation": 4,
+  "optimizer": "Adafactor",
+  "mixed_precision_fp16": true,
+  "encoder_frozen": false,
+  "seed": 42,
+  "test_used_during_training": false
+}

@@ -1,0 +1,35 @@
+{
+  "legacy": false,
+  "base": "microsoft/trocr-base-handwritten",
+  "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+  "seed": 42,
+  "method": "A",
+  "lr": 1e-05,
+  "accum": 1,
+  "batch": 1,
+  "epochs": 8,
+  "patience": 5,
+  "manifest": "9bdf93880ec5c761dc1f67dcb117075e79f45259bb6423cedccad6aaf094be80",
+  "train": [
+    "v1_catatan_48_line_029",
+    "v1_catatan_18_line_019",
+    "catatan_3_line_009",
+    "v1_catatan_26_line_019"
+  ],
+  "validation": [
+    "v1_catatan_48_line_029",
+    "v1_catatan_18_line_019",
+    "catatan_3_line_009",
+    "v1_catatan_26_line_019"
+  ],
+  "torch": "2.12.1+cu132",
+  "transformers": "4.56.2",
+  "device": "cuda",
+  "optimizer": "Adafactor",
+  "amp": true,
+  "clip": 1,
+  "beams": 1,
+  "max_new_tokens": 128,
+  "scheduler": "plateau CER x0.5 patience 2",
+  "canvas_min": 96
+}

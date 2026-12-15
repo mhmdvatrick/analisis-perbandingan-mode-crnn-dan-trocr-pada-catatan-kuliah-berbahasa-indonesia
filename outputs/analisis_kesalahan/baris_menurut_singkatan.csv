@@ -1,0 +1,5 @@
+﻿kelompok,model,baris,jumlah_halaman,karakter,kata,substitusi,insersi,delesi,edit_kata,CER_pct,WER_pct
+Ada singkatan,CRNN,14,2,613,99,38,6,9,38,8.64600326264274,38.38383838383838
+Ada singkatan,TrOCR,14,2,613,99,26,2,2,23,4.893964110929853,23.232323232323232
+Tanpa singkatan dalam kamus,CRNN,102,5,5846,816,286,49,152,296,8.330482381115292,36.27450980392157
+Tanpa singkatan dalam kamus,TrOCR,102,5,5846,816,211,41,103,205,6.072528224426959,25.122549019607842

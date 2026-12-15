@@ -1,0 +1,5 @@
+line_id,source_page,image_path,transcription,prediction,loss,chars,generated,steps,eos,repeat,dots,short,cer,wer
+v1_catatan_48_line_029,catatan_48.jpeg,data/dataset_v1_review/crops/catatan_48_line_029__370_81_446_107.png,bar.,bar.,1.6986347436904907,4,4,3,True,False,False,False,0.0,0.0
+v1_catatan_18_line_019,catatan_18.jpg,data/dataset_v1_review/crops/catatan_18_line_019__7_703_162_745.png,mata saya.,makasaya .,1.8622369766235352,10,10,6,True,False,False,False,30.0,100.0
+catatan_3_line_009,catatan_3.jpg,data/processed/manual_lines/catatan_3_line_009.png,- Ozon,-000.,5.1839189529418945,6,5,4,True,False,False,False,83.33333333333333,100.0
+v1_catatan_26_line_019,catatan_26.jpg,data/processed/reviewed_lines/catatan_26_line_019__13_732_733_758.png,6. Pengertian Senam Irama,6 . Recognition Semana IREA,7.637010097503662,25,27,10,True,False,False,False,56.0,125.0

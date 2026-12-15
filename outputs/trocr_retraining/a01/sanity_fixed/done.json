@@ -1,0 +1,17 @@
+{
+  "epoch": 7,
+  "train_loss": 0.1679952663835138,
+  "val_loss": 0.020466361369471997,
+  "cer": 0.0,
+  "wer": 0.0,
+  "lr": 5e-06,
+  "next_lr": 5e-06,
+  "updates": 4,
+  "skips": 0,
+  "stale": 0,
+  "seconds": 3.1842785999760963,
+  "tag": "sanity_fixed",
+  "method": "A",
+  "initial_lr": 1e-05,
+  "accum": 1
+}

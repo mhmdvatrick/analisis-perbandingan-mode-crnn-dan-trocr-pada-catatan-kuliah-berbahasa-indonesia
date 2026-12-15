@@ -1,0 +1,37 @@
+﻿line_id,halaman,posisi,singkatan,acuan,arti,model,prediksi,hasil,benar,baris_acuan,baris_prediksi
+catatan_2_line_006,catatan_2.jpg,2,yg,yg,yang,CRNN,g,substitusi,False,8  Hal yg kita lakukan sblm gunung merapi meletus adalah=,a Hal g kita lakukan sblm gunung imerapi meletus adalan =
+catatan_2_line_006,catatan_2.jpg,5,sblm,sblm,sebelum,CRNN,sblm,benar,True,8  Hal yg kita lakukan sblm gunung merapi meletus adalah=,a Hal g kita lakukan sblm gunung imerapi meletus adalan =
+catatan_2_line_006,catatan_2.jpg,2,yg,yg,yang,TrOCR,yg,benar,True,8  Hal yg kita lakukan sblm gunung merapi meletus adalah=,8. Hal yg kita lakukan sblm gunung merapi meletus adalah .
+catatan_2_line_006,catatan_2.jpg,5,sblm,sblm,sebelum,TrOCR,sblm,benar,True,8  Hal yg kita lakukan sblm gunung merapi meletus adalah=,8. Hal yg kita lakukan sblm gunung merapi meletus adalah .
+catatan_2_line_008,catatan_2.jpg,1,dgn,dgn,dengan,CRNN,dgn,benar,True,dgn gunung merapi,dgn gunung mesapl
+catatan_2_line_008,catatan_2.jpg,1,dgn,dgn,dengan,TrOCR,dgn,benar,True,dgn gunung merapi,dgn gunung merapi
+catatan_2_line_010,catatan_2.jpg,1,yg,yg,yang,CRNN,yg,benar,True,yg berada di dekat tempat tinggal,yg berada di dikat tempat tinggal
+catatan_2_line_010,catatan_2.jpg,1,yg,yg,yang,TrOCR,yg,benar,True,yg berada di dekat tempat tinggal,yg berada di dekat tempat tinggal
+catatan_2_line_013,catatan_2.jpg,7,yg,yg,yang,CRNN,yg,benar,True,4. Haralkan Jalur² evakuasi dan tempat perlindungan yg,"4. Hapalkan jalurs, Crakuasi dan tempat Perlinungan yg"
+catatan_2_line_013,catatan_2.jpg,7,yg,yg,yang,TrOCR,yg,benar,True,4. Haralkan Jalur² evakuasi dan tempat perlindungan yg,4. Hapalkan jalur² CRAkuasi dan tempat Perlinaungan yg
+catatan_2_line_014,catatan_2.jpg,3,olh,olh,oleh,CRNN,oih,substitusi,False,sah ditentukan olh pihak berwenang,sah ditentukan oih pihak birenang.
+catatan_2_line_014,catatan_2.jpg,3,olh,olh,oleh,TrOCR,olb,substitusi,False,sah ditentukan olh pihak berwenang,sah ditentukan olb pihak berwenang.
+catatan_2_line_016,catatan_2.jpg,3,sgl,sgl,segala,CRNN,,delesi,False,untuk menyiapkan sgl keperluan penting sblm terjadi letusan.,untuk menyiapkan gi keprluan Penting sblniterjadi tetusan.
+catatan_2_line_016,catatan_2.jpg,6,sblm,sblm,sebelum,CRNN,Penting,substitusi,False,untuk menyiapkan sgl keperluan penting sblm terjadi letusan.,untuk menyiapkan gi keprluan Penting sblniterjadi tetusan.
+catatan_2_line_016,catatan_2.jpg,3,sgl,sgl,segala,TrOCR,sgi,substitusi,False,untuk menyiapkan sgl keperluan penting sblm terjadi letusan.,untuk menyiapkan sgi keperluan penting sbim terjadi letusan.
+catatan_2_line_016,catatan_2.jpg,6,sblm,sblm,sebelum,TrOCR,sbim,substitusi,False,untuk menyiapkan sgl keperluan penting sblm terjadi letusan.,untuk menyiapkan sgi keperluan penting sbim terjadi letusan.
+catatan_2_line_017,catatan_2.jpg,2,yg,yg,yang,CRNN,yg,benar,True,Hal yg kita lakukan setelah gunung berapi meletus adalah,dal yg kita lakukan sestelah gunung berapi mesetus adaran
+catatan_2_line_017,catatan_2.jpg,2,yg,yg,yang,TrOCR,yg,benar,True,Hal yg kita lakukan setelah gunung berapi meletus adalah,Hal yg kita lakukan setelah gunung berapi meletus adalah
+v1_catatan_2_line_019,catatan_2.jpg,3,yg,yg,yang,CRNN,yg,benar,True,2. Hindari tempat yg terkena hujan abu karena partikel²,2. Hindari tempat yg tertena hujan abu karena partihela
+v1_catatan_2_line_019,catatan_2.jpg,3,yg,yg,yang,TrOCR,yg,benar,True,2. Hindari tempat yg terkena hujan abu karena partikel²,a. Hindari tempat yg terkena hujan abu karena partikeiz
+v1_catatan_2_line_020,catatan_2.jpg,3,tsb,tsb,tersebut,CRNN,tsb,benar,True,dari abu tsb dpt merusak paru².,dari abu tsb dpt merusak paru².
+v1_catatan_2_line_020,catatan_2.jpg,4,dpt,dpt,dapat,CRNN,dpt,benar,True,dari abu tsb dpt merusak paru².,dari abu tsb dpt merusak paru².
+v1_catatan_2_line_020,catatan_2.jpg,3,tsb,tsb,tersebut,TrOCR,tsb,benar,True,dari abu tsb dpt merusak paru².,dari abu tsb dpt merusak paru².
+v1_catatan_2_line_020,catatan_2.jpg,4,dpt,dpt,dapat,TrOCR,dpt,benar,True,dari abu tsb dpt merusak paru².,dari abu tsb dpt merusak paru².
+v1_catatan_2_line_023,catatan_2.jpg,1,blm,blm,belum,CRNN,bim,substitusi,False,blm bersih dari abu vulkanik.,bim bersih dari Abu jultanik.
+v1_catatan_2_line_023,catatan_2.jpg,1,blm,blm,belum,TrOCR,bim,substitusi,False,blm bersih dari abu vulkanik.,bim bersih dari Abu Vulkanik.
+v1_catatan_2_line_024,catatan_2.jpg,2,yg,yg,yang,CRNN,yg,benar,True,9. Tindakan yg bisa kita lakukan supaya tdk terkena banjir =,3. Tindakan yg bisa kita lakukan Supaya tak terrena bbr :
+v1_catatan_2_line_024,catatan_2.jpg,7,tdk,tdk,tidak,CRNN,tak,substitusi,False,9. Tindakan yg bisa kita lakukan supaya tdk terkena banjir =,3. Tindakan yg bisa kita lakukan Supaya tak terrena bbr :
+v1_catatan_2_line_024,catatan_2.jpg,2,yg,yg,yang,TrOCR,yg,benar,True,9. Tindakan yg bisa kita lakukan supaya tdk terkena banjir =,3. Tingakan yg bisa kita lakukan supaya tak terkena bahiri
+v1_catatan_2_line_024,catatan_2.jpg,7,tdk,tdk,tidak,TrOCR,tak,substitusi,False,9. Tindakan yg bisa kita lakukan supaya tdk terkena banjir =,3. Tingakan yg bisa kita lakukan supaya tak terkena bahiri
+v1_catatan_2_line_025,catatan_2.jpg,3,pd,pd,pada,CRNN,pa,substitusi,False,1. Membuang sampah pd tempatnya,1. Membuang sampah pa tempatnya
+v1_catatan_2_line_025,catatan_2.jpg,3,pd,pd,pada,TrOCR,pd,benar,True,1. Membuang sampah pd tempatnya,1. Membuang sampah pd tempatnya
+v1_catatan_2_line_026,catatan_2.jpg,4,yg,yg,yang,CRNN,yg,benar,True,2. Membuat saluran air yg baik,2. Membulat saluran alr yg baik
+v1_catatan_2_line_026,catatan_2.jpg,4,yg,yg,yang,TrOCR,yg,benar,True,2. Membuat saluran air yg baik,2. Membuat saluran air yg balf
+v1_catatan_35_line_005,catatan_35.jpeg,2,thd,thd,terhadap,CRNN,thd,benar,True,"sensitif thd pemilihan hiperparameter, biaya komputasi tinggi, dan","sensitit thd pemilihan hiperparameter, biaya komputasi tinggi, dan"
+v1_catatan_35_line_005,catatan_35.jpeg,2,thd,thd,terhadap,TrOCR,thd,benar,True,"sensitif thd pemilihan hiperparameter, biaya komputasi tinggi, dan","sensitit thd pemilihan hiperparameter, biaya komputasi tinggi, dan"

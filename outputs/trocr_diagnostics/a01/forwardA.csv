@@ -1,0 +1,4 @@
+line_id,source_page,image_path,transcription,prediction,loss,chars,generated,steps,eos,repeat,dots,short,cer,wer
+catatan_6_line_001,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_001.png,soal :,""" Neal ,",9.508356094360352,6,8,4,True,False,False,False,83.33333333333333,150.0
+catatan_6_line_002,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_002.png,1. Apakah gempa bumi itu?,- Alakah gamba bumi itu ?,13.093770980834961,25,25,12,True,False,False,False,24.0,100.0
+catatan_6_line_003,catatan_6.jpg,data/processed/manual_lines/catatan_6_line_003.png,2. Apa yang menyebabkan terjadi nya Tsunami?,( Are many menyebakan terladiaya Tsunami ?,13.1571626663208,44,42,17,True,False,False,False,25.0,100.0
