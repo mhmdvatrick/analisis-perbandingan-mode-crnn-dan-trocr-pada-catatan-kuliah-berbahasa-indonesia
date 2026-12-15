@@ -18,3 +18,7 @@ data/dataset_v1_review/backups/
 !/outputs/trocr_retraining/
 !/outputs/htr_v1/
 !/outputs/models/
+!/outputs/htr_v1/**/*.pt
+!/outputs/trocr_retraining/**/*.pt
+!/outputs/models/*.pth
+!/outputs/models/**/*.safetensors
