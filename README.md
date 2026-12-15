@@ -27,4 +27,6 @@ python -c "import torch; assert torch.cuda.is_available(), 'CUDA belum terbaca';
 
 Kedua model memakai split halaman yang sama dengan seed 42. Jumlah crop train, validation, dan test berturut-turut 924, 115, dan 116. Notebook mengaudit gambar, menyimpan split, dan menampilkan grafik per epoch. Patience early stopping untuk CRNN adalah 10 epoch dan untuk TrOCR 5 epoch.
 
-Setiap run membuat folder baru di `outputs/htr_v1/`. Simpan salinan folder run setelah selesai, termasuk `comparison.csv`, manifest, alfabet, processor, dan bobot terbaik masing-masing model. Hasil training lokal tidak ikut Git. Notebook belum menyediakan resume otomatis.
+Klik **Run All** untuk melatih kedua model dan mengevaluasinya. Setelah bagian 11.3 selesai, hasil baru menggantikan isi `outputs/training/`. Run All secara default memulai kedua model dari epoch 1. Jika terputus, atur `LANJUTKAN=True` lalu klik **Run All** lagi untuk melanjutkan dari checkpoint di `outputs/training_progress/`. Untuk melihat hasil saja, atur `MULAI_TRAINING=False`.
+
+Pertahankan folder `outputs/htr_v1/20261213_212557_999840/` karena notebook membaca konfigurasi dan pembagian data dari sana. Notebook memakai cache lokal TrOCR dalam mode offline.
