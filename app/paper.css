@@ -1,0 +1,124 @@
+:root {--ink:#203e65;--pencil:#c05d37;--rule:#d9e0e6}
+.st-key-paper_result textarea {
+  line-height:32px!important; padding:8px 16px 12px 26px!important;
+  background:linear-gradient(90deg,transparent 17px,#bf654657 17px 18px,transparent 18px),
+    repeating-linear-gradient(#fffefa 0 31px,#dce6ef 31px 32px) 0 8px;
+  background-attachment:local;caret-color:#ac502d;font-family:Georgia,serif!important;
+}
+.st-key-paper_source [data-testid="stText"] {
+  border-left:2px solid var(--pencil);padding:8px 14px;background:#f8f4ec;
+}
+.st-key-paper_source [data-testid="stText"] pre {
+  font:1.12rem/1.6 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;
+}
+.st-key-paper_source [data-testid="stSlider"] {padding-inline:6px}
+.st-key-paper_source [data-testid="stImage"] img {border-radius:4px}
+[data-testid="stAppViewContainer"] {
+  background:linear-gradient(90deg,#e8e3d842,transparent 22%,transparent 78%,#e8e3d842);
+}
+.folio {border-color:var(--ink)}
+.folio span:first-child:before {content:""; display:inline-block; width:9px;height:9px;
+  margin-right:10px; background:var(--pencil);transform:rotate(45deg)}
+.mast em {position:relative;display:inline-block;color:var(--ink);white-space:nowrap}
+.mast svg {position:absolute;left:0;bottom:-.18em;width:100%;height:.35em}
+.mast path,.paper-empty path {stroke:var(--pencil);stroke-width:2.5;stroke-linecap:round;
+  stroke-linejoin:round;fill:none;stroke-dasharray:1;animation:write 1.15s ease-out both}
+.st-key-paper_upload,.st-key-paper_source,.st-key-paper_result,.st-key-paper_wait {
+  background:#fffefa;border-color:var(--rule)!important;
+  box-shadow:0 4px 10px #17385d06,0 1px 2px #17385d08;
+}
+[class*="st-key-paper_"] h3:before {font:600 .8rem monospace;color:var(--pencil);
+  letter-spacing:.07em;margin-right:12px}
+.st-key-paper_source h3:before {content:"01"}
+.st-key-paper_result h3:before,.st-key-paper_wait h3:before {content:"02"}
+.paper-empty {min-height:116px;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:8px;color:#52647a;font-size:.89rem;text-align:center;
+  padding:14px;background:repeating-linear-gradient(transparent 0 27px,#31578010 27px 28px)}
+.paper-empty svg {width:138px}
+.paper-empty path {stroke:#315780;stroke-width:1.8;animation-delay:.15s}
+.type-sample {font:italic 2rem Georgia;color:var(--ink)}
+.type-sample:after {content:"";display:inline-block;height:.85em;border-right:2px solid var(--pencil);
+  margin-left:4px;animation:blink .65s steps(2) 4}
+.st-key-preview img,[data-testid="stTextArea"] {animation:reveal .45s ease-out both}
+.st-key-reading {position:relative;overflow:hidden}
+.st-key-reading:after {content:"";position:absolute;inset:0 auto 0 0;width:18%;
+  background:linear-gradient(90deg,transparent,#e8a06445);border-right:2px solid var(--pencil);
+  animation:scan 2s ease-in-out infinite;pointer-events:none}
+.ink-lines {width:min(220px,80%);display:grid;gap:8px}
+.ink-lines i {height:4px;border-radius:4px;background:#41618b;transform-origin:left;
+  animation:line 2s ease-in-out infinite both}
+.ink-lines i:nth-child(2){width:84%;animation-delay:.3s}
+.ink-lines i:nth-child(3){width:57%;animation-delay:.6s}
+button:not(:disabled),[data-testid="stFileUploaderDropzone"] {transition:transform .18s,background-color .18s,box-shadow .18s}
+@media(hover:hover){
+  button:not(:disabled):hover {transform:translateY(-2px);box-shadow:0 4px 8px #14335714}
+  [data-testid="stFileUploaderDropzone"]:hover {background:#e6eef6;border-color:#315780}
+}
+@keyframes write {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.block-container {padding-top:1.6rem!important;max-width:1170px!important}
+[data-testid="stHeader"] {display:none}
+[data-testid="stAppViewContainer"] {background:#f6f5f0}
+.wordmark {display:flex;align-items:center;gap:11px;font:bold 1.65rem Georgia;color:#193855}
+.wordmark svg {width:38px}
+.wordmark span {font:14px 'Segoe UI',sans-serif;color:#52647a;border-left:1px solid #c8cdd1;padding-left:16px;margin-left:5px}
+.cover {position:relative;isolation:isolate;overflow:hidden;border-radius:22px;
+  background-color:#173955;background-image:radial-gradient(#91b2c32b 1px,transparent 1px);
+  background-size:18px 18px;color:white;padding:34px 4%;margin:4px 0 9px}
+.cover-copy {position:relative;z-index:1;width:71%}
+.edition {color:#a9d9d0;font:600 11px monospace;letter-spacing:.14em;margin-bottom:12px}
+.cover .mast {color:#fffaf1!important;line-height:1.16!important;font-size:clamp(2rem,4.25vw,3.35rem)!important}
+.cover .mast em {color:#ffd28b}
+.cover .mast path {stroke:#f8ae59}
+.intro {font-size:1rem;line-height:1.5;color:#e1edf3;margin-top:18px}
+.desk {position:absolute;right:1%;bottom:0;height:100%;max-width:32%}
+.pencil {animation:sketch 1.25s ease-in-out both}
+@keyframes sketch {0%{transform:translate(-36px,6px)}40%{transform:translate(-22px,-5px)}65%{transform:translate(-14px,4px)}100%{transform:none}}
+[data-testid="stRadio"] [role="radiogroup"] {display:flex;gap:5px;border-radius:14px;
+  padding:5px;background:#e7e8e5;width:fit-content;max-width:100%;flex-wrap:nowrap}
+[role="radiogroup"] label {margin:0!important;padding:9px 22px;border-radius:10px;transition:background .2s}
+[role="radiogroup"] label>div:first-child {position:absolute;opacity:0}
+[role="radiogroup"] label:has(input:checked) {background:#193e60;box-shadow:0 2px 4px #10324533}
+[role="radiogroup"] label:has(input:checked) p {color:white}
+[role="radiogroup"] label:focus-within {outline:2px solid #cb7544}
+[role="radiogroup"] label p {font-weight:600!important}
+.st-key-paper_upload,.st-key-paper_source,.st-key-paper_result,.st-key-paper_wait {
+  border-radius:18px!important;padding:20px!important;box-shadow:0 5px 15px #203e6507}
+.st-key-paper_upload [data-testid="stFileUploaderDropzone"] {
+  border:1.5px dashed #83a9aa;border-radius:12px;background:#eef6f4;padding:18px 22px}
+.st-key-paper_upload [data-testid="stFileUploaderDropzone"] button {background:#1d5556;color:white;border:0;border-radius:9px;font-size:0}
+.st-key-paper_upload [data-testid="stFileUploaderDropzone"] button:after {content:"Pilih gambar";font:600 15px 'Segoe UI',sans-serif}
+[data-testid="stFileUploaderDropzoneInstructions"] > * {display:none!important}
+[data-testid="stFileUploaderDropzoneInstructions"]:after {content:"Tarik gambar ke sini";font:600 16px 'Segoe UI',sans-serif;color:#204b4f}
+.wordmark img {width:38px}
+.cover>img {position:absolute;right:1%;bottom:0;width:32%;max-height:100%}
+.mast img {position:absolute;left:0;bottom:-.18em;width:100%;height:.35em}
+[data-testid="stFileUploaderDropzoneInstructions"] small {display:none}
+.st-key-paper_source h3,.st-key-paper_result h3,.st-key-paper_wait h3 {font:600 1.35rem Georgia!important}
+.paper-empty {border-radius:10px;background-color:#f7f7f2}
+@media(max-width:760px){
+  .wordmark span {display:none}
+  .block-container {padding:1rem!important}
+  .cover {padding:22px 18px}
+  .cover-copy {width:100%}
+  .cover .mast {font-size:clamp(1.65rem,7vw,2rem)!important}
+  .cover .mast em {display:block;width:fit-content}
+  .desk {height:auto;width:36%;max-width:36%;bottom:auto;top:12%}
+  .intro {font-size:.89rem}
+  .edition {font-size:9px}
+  [role="radiogroup"] label {padding:8px 12px}
+  .st-key-paper_upload [data-testid="stFileUploaderDropzone"] {flex-wrap:wrap;gap:10px;padding:14px}
+  [data-testid="stHorizontalBlock"]:has(.wordmark) {flex-wrap:nowrap!important}
+  [data-testid="stHorizontalBlock"]:has(.wordmark)>div {min-width:0!important;width:50%!important;flex:1 1 0!important}
+  .cover>img {width:35%;top:9%;bottom:auto}
+  [data-testid="stHorizontalBlock"]:has(.wordmark) button {padding:5px!important}
+  [data-testid="stHorizontalBlock"]:has(.wordmark) button p {font-size:12px!important}
+}
+@keyframes blink {50%{opacity:0}}
+@keyframes reveal {from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes scan {from{left:-18%}to{left:100%}}
+@keyframes line {0%,100%{transform:scaleX(.04);opacity:.25}50%,75%{transform:scaleX(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .block-container *,.block-container *:after {animation:none!important;transition:none!important}
+  .st-key-reading:after {display:none}
+  .block-container button:hover {transform:none}
+}
