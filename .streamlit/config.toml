@@ -1,0 +1,13 @@
+[server]
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#234e85"
+backgroundColor = "#fcfbf7"
+secondaryBackgroundColor = "#eef2f6"
+textColor = "#1c304b"
